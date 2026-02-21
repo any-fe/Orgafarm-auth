@@ -1,0 +1,95 @@
+.forgot-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #74ebd5 0%, #acb6e5 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+  }
+  
+  h1 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 32px;
+  }
+  
+  p {
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  .forgot-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  input[type="email"] {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  button[type="submit"] {
+    padding: 12px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .message {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #e0ffe0;
+    color: #2e7d32;
+    border: 1px solid #2e7d32;
+    border-radius: 8px;
+    font-size: 16px;
+  }
+  
+  .button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .back-home,
+  .register-button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+  }
+  
+  .back-home {
+    background-color: #ffb347;
+  }
+  
+  .back-home:hover {
+    background-color: #ff9800;
+  }
+  
+  .register-btn {
+    background-color: #4caf50;
+  }
+  
+  .register-btn:hover {
+    background-color: #388e3c;
+  }
+  

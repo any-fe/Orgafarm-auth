@@ -1,0 +1,74 @@
+* {
+    font-family: sans-serif;
+}
+.card-left {
+    height: 100vh;
+}
+
+.card-left-text, .card-left-span {
+    font-size: 30px;
+}
+
+
+.card-left-span {
+    color: #AAA713;
+}
+
+.card-left-title {
+    color: #032D23;
+    font-size: 60px;
+}
+
+.input-box {
+    width: 385px;
+    height: 60px;
+    border: 2px solid #032D23;
+    border-radius: 6px;
+}
+
+.input-start {
+    width: 380px;
+    height: 58px;
+    outline: none;
+    background: transparent;
+    border: none;
+    font-size: 18px;
+}
+
+.Forget-text {
+    color: #032D23;
+    font-size: 18px;
+}
+
+.login-button {
+    width: 385px;
+    height: 64px;
+    font-size: 20px;
+    background-color: #032D23;
+    border-radius: 6px;
+    color: #fff;
+    border: none;
+}
+
+.login-button:hover {
+    color: #fff;
+    box-shadow: 0 0 12px rgba(0, 255, 153, 0.5), 0 0 24px rgba(0, 204, 255, 0.3);
+}
+
+.input-checkbox {
+    font-size: 25px;
+}
+
+.bottom-text {
+    color: #AAA713;
+    font-size: 25px;
+}
+
+.bottom-subtitle {
+    color: #032D23;
+    font-size: 25px;
+}
+
+.card-right {
+    height: 100vh;
+}
